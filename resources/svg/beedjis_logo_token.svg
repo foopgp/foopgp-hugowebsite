@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- beedjis: foopgp's token as on its "join" page, orange on violet, its ring
+  and its Ɉ drawn thicker. The Ɉ is the f of the foomms wordmark turned back
+  over, the barred J it was made from.
+
+  Copyright 2026 Jean-Jacques Brucker (u4sRyUhEbNU5OwyLEjfSwaXAe_42.17-002.76) <jjbrucker@foopgp.org>
+  Copyright 2026 Mnêmê (u5001777236237.945e_43.30_005.38 claude-opus-5-5) <mneme@foopgp.org>
+  SPDX-License-Identifier: GPL-3.0-only -->
+<svg viewBox="0 0 500 500" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <circle id="token" cx="250" cy="250" r="225" fill="#31264b" stroke="#ff8012" stroke-width="50"/>
+  <path id="j" fill="#ff8012" transform="translate(250,250) scale(11) translate(-92.95,-91.51)" d="M 88.429228 103.82557 C 90.413885 103.82557 92.168578 103.26133 93.421208 102.04847 C 94.67242 100.83697 95.426057 99.066238 95.865437 96.827885 L 95.865437 96.826448 L 96.841692 91.776956 L 99.04725 91.776956 L 99.945864 87.255131 L 97.728803 87.255131 L 99.291673 79.199237 L 94.304006 79.199237 L 92.739699 87.256569 L 90.535579 87.256569 L 89.636965 91.776956 L 91.855463 91.776956 L 90.974102 96.330413 C 90.703746 97.708903 90.29168 98.549669 90.056797 98.806274 C 89.799078 99.081185 89.439883 99.259175 88.650646 99.259175 L 86.849105 99.259175 L 85.963431 103.82557 L 88.429228 103.82557 z"/>
+</svg>

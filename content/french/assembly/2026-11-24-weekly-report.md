@@ -77,8 +77,8 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 ### Au cœur de la réunion
 
 - Premiers retours sur le début de [beedjis](https://beedjis.foopgp.org/fr/) (il manque encore énormément de choses).
-- Préparation de l’OSXP Paris, où Éric et Jean-Jacques iront début décembre (mais pas en tant qu’exposant cette année).
-- Comparatif des différentes messageries, foomms a autant d’arguments que ses plus gros concurrents, et un argument qu’elle est la seule à avoir : sans Internet.
+- Préparation de l’OSXP Paris, où au minimum Éric et Jean-Jacques iront début décembre (mais pas en tant qu’exposant cette année).
+- Comparatif des différentes messageries, foomms a autant d’arguments que ses plus gros concurrents, et un argument qu’elle est la seule à avoir : **foomms ne dépend pas d'Internet**.
 - Discussions techniques autour de NextCloud et de ses très nombreux arguments. Puis du Raspberry Pi ou de YunoHost pour l’héberger.
 - foomms a été refusé par F-Droid car il a moins de 3 mois : <https://gitlab.com/fdroid/fdroiddata/-/merge_requests/56896>
 
@@ -105,15 +105,14 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 
 Liste non-exhaustive des tâches à réaliser ou chantiers en cours :
 
+- **beedjis** & **Comptabilité Ɉ** — tâche prioritaire en cours. (Drafts des Innovations et concepts sous-jacents : [ici](https://foopgp.org/documents/en/).)
 - **Comptabilité €** ([dépôt](https://codeberg.org/foopgp/foopgp-cashflow) git non-public) — automatiser la chaîne HelloAsso : les paiements se reprennent désormais par l’API de HelloAsso (septembre et octobre) ; reste à la faire tourner seule, au plus près du temps réel, et à remercier automatiquement.
-- **Comptabilité Ɉ** — publier les deux certifications en attente, puis faire passer le registre au format courant : l’outil de promotion ne lit plus la version dans laquelle il est écrit. Finaliser par ailleurs [les innovations et concepts sous-jacents](https://foopgp.org/documents/en/), comme celui d’**arbres universels d’entités** ([spécifications](https://foopgp.org/documents/en/draft-foopgp-uetree-00.txt) et [code](https://codeberg.org/foopgp/bash-libs/src/branch/main/bin/bl-uetree)). Et démarrer le frontend (dépôt et paquet à créer).
-- **beedjis** — publier le journal public jusqu’à octobre dans la chaîne des djis, puis le journal interne : les djis que chaque adhérent certifié peut créer, et les chiffres complets de l’association.
-- **Bibliothèque d’identité pgpid** — les neuf catalogues de traduction sont désormais complets ; restent quelques points de forme dans le paquet avant de la présenter à une communauté extérieure (Debian, LibrePGP).
+- **Outil en ligne de commande pgpid** — Une complète revue de code est necessaie avant toute présentation à une communauté extérieure (Debian, LibrePGP).
 - **Serveur de certificats** ([onak-foopgp](https://codeberg.org/foopgp/onak) → <https://keys.foopgp.org/>) — durcissement et redondance.
 - **Adresses de courriel** — publier les clés de `*@foopgp.org` par le mécanisme standard de découverte (WKD).
-- **Messagerie foomms** — éprouver les **groupes MMS** avec de vrais groupes, et foomms sur d’autres téléphones que les nôtres. L’édition **foomms+**, qui glisse l’historique des appels entre les messages (le magasin Google ne l’autorise pas à une messagerie), a été refusée par F-Droid pour l’instant, faute de trois mois d’existence : la proposer de nouveau ensuite.
-- **Bibliothèque système** — reprendre la bibliothèque bl-djibian qui crée les comptes sur les postes : trois fonctions, dont une à refaire entièrement. Elle aura son propre paquet.
-- **Infrastructure** — migrer la chaîne de construction sur un serveur à jour, puis mettre nos deux serveurs en redondance, afin qu’une panne de l’un ne coupe rien. La machine de construction actuelle n’a plus assez de mémoire pour la dernière version de l’assistant.
+- **Messagerie foomms** — L’édition **foomms+**, qui glisse l’historique des appels entre les messages (le magasin Google ne l’autorise pas à une messagerie), a été refusée par F-Droid pour l’instant, faute de trois mois d’existence : la proposer de nouveau ensuite, ou faire valoir que l'application a déjà des utilisateurs et est déjà sur le Play Store
+- **bl-djibian** — Reprendre la bibliothèque GNU/Linux bl-djibian qui crée et gèrent les comptes Unix à partir des certificats PGP ID : trois fonctions, dont une à refaire entièrement. Elle aura son propre paquet.
+- **Infrastructure (build)** — Migrer la chaîne de construction sur un serveur à jour et avec suffisament de mémoire vive, puis mettre nos serveurs en redondance, afin qu’une panne de l’un ne coupe rien. (La machine de construction actuelle n’a pas assez de RAM pour construire certains paquets).
 - **Djibian** (la plupart de [nos dépôts git](https://codeberg.org/djibian)) — Maintenance continue : prise en compte des retours utilisateur, présélection de logiciels pertinents, pré-configuration des logiciels que nous mettons en avant (eg: xfce, evolution, thunderbird, …), etc.
 
 ### Agenda

@@ -9,13 +9,17 @@ image: "images/banner/foopgp+dji+djibian.png"
 type: "meeting"
 ---
 
+**Attention : pas de visio le mardi 8 décembre prochain, pour cause de déplacement d'au moins Éric et Jean-Jacques sur Paris.**
+
+
 ***Présents : Eric L, Aveline G, Laurent C, Jean-Jacques B.***
 
-### Ordre du jour prochaine visio mardi 8 décembre 2026 à 21h sur NextCloud : <https://cloud.foopgp.org/call/yfomgu8q>
+### Ordre du jour prochaine visio mardi 15 décembre 2026 à 21h sur NextCloud : <https://cloud.foopgp.org/call/yfomgu8q>
 
 *Note : Si problème, on se retrouve sur notre salon JITSI : [https://meet.jit.si/foopgp](https://meet.jit.si/foopgp).*
 
 - Points habituels : (revue de presse + déplacements + revue des travaux réalisés, en cours, ou à prévoir **pour l’association**).
+- Retour sur **OSXP Paris** des 9 et 10 décembre.
 
 ### Ordres du soir (mardi 1er décembre)
 

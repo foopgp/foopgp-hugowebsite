@@ -2,14 +2,14 @@
 title: "2026 S49 Rapport Hebdomadaire"
 lang: fr
 date: 2026-12-01T21:00:00+01:00
-draft: true
+draft: false
 bg_image: "images/backgrounds/puzzle.jpg"
 description : "Compte rendu du conseil du Mardi soir"
 image: "images/banner/foopgp+dji+djibian.png"
 type: "meeting"
 ---
 
-***Présents : …***
+***Présents : Eric L, Aveline G, Laurent C, Jean-Jacques B.***
 
 ### Ordre du jour prochaine visio mardi 8 décembre 2026 à 21h sur NextCloud : <https://cloud.foopgp.org/call/yfomgu8q>
 
@@ -20,7 +20,7 @@ type: "meeting"
 ### Ordres du soir (mardi 1er décembre)
 
 - Points habituels : (revue de presse + déplacements et actions réalisés, en cours, ou à prévoir).
-- **Djibian** : une nouvelle image d’installation, à essayer.
+- **Djibian** : une nouvelle image d’installation, à essayer : <https://iso.foopgp.org/djibian/test/>
 - **OSXP Paris** les 9 et 10 décembre : qui y va, et quand.
 
 ### Stingynalty
@@ -47,17 +47,24 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 
 *Ces chiffres sont en train d’être automatisés avec le développement de **beedjis** ([https://beedjis.foopgp.org/](https://beedjis.foopgp.org/)).*
 
-***Seuls les adhérents dont l’identité PGP ID est certifiée par la Toile de Confiance voient leurs djis effectivement créés et utilisables.***
+***Seuls les adhérents dont l’identité PGP ID est certifiée  par la Toile de Confiance voient leurs djis effectivement créés et  utilisables.***
 
-*Aux adhérents pas encore certifiés : venez nous rencontrer lors d’un de nos prochains ateliers pour finaliser la certification de votre identité, débloquer la création de vos djis et pouvoir les échanger au sein de l’association.*
+*Aux adhérents pas encore certifiés : venez nous rencontrer lors  d’un de nos prochains ateliers pour finaliser la certification de votre  identité, débloquer la création de vos djis et pouvoir les échanger au  sein de l’association.*
 
 ### Revue de presse
 
-- …
+- Claude cherche à casser le RSA-2048 : <https://www.journaldugeek.com/2026/12/01/claude-na-pas-casse-le-chiffrement-rsa-2048-voici-ce-quanthropic-a-reellement-decouvert>
+- Certains modèles d’IA sont jugés trop puissant pour être lancés sans risque : <https://www.lesnumeriques.com/intelligence-artificielle/openai-et-anthropic-pourquoi-leurs-futurs-modeles-d-ia-inquietent-leurs-propres-employes-n268513.html>
+- Anthropic permet désormais à Claude de valider son propre code : les développeurs vont-ils devenir inutiles ? <https://www.lesnumeriques.com/intelligence-artificielle/anthropic-permet-desormais-a-claude-de-valider-son-propre-code-les-developpeurs-vont-ils-devenir-inutiles-n268405.html>
+- Les cyberattaques continuent : <https://www.journaldugeek.com/2026/12/01/cyberattaque-2-milliards-de-mots-de-passe-voles-mauvaise-nouvelle-si-vous-habitez-en-france>
 
 ### Au cœur de la réunion
 
-- …
+- Aveline pourrait venir nous rejoindre au Salon de l’Open Source Experience à Paris
+- Préparation du Salon : liste des entreprises et personnes à y rencontrer
+- Essayer la nouvelle ISO djibian : <https://iso.foopgp.org/djibian/test/>
+- Laurent et Eric sont d’accord pour être validateurs dans le bloc 0 pour le bloc 1 de beedjis
+- Il nous faudra imprimer des cartes de visite pour Paris. Du coup JJ a montré à  2ric la fonctionnalité qui les génère dans foodjis sur PC.
 
 ### Production de la semaine (24 novembre — 1er décembre)
 

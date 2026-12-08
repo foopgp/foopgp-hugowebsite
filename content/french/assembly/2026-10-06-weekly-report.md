@@ -96,7 +96,7 @@ Pas de revue de presse cette semaine.
     en français et en anglais, avec une démonstration en vidéo.
   - La façon dont un certificat PGP ID se lit comme une **carte de visite**,
     par n'importe quel carnet d'adresses, est maintenant
-    [écrite noir sur blanc](https://foopgp.org/documents/en/draft-foopgp-openpgp-vcard-00.txt),
+    [écrite noir sur blanc](https://foopgp.org/documents/en/draft-foopgp-openpgp-vcard-01.txt),
     avec nos autres spécifications.
 - **sshwgpg** (<https://codeberg.org/foopgp/sshwgpg>) — sortie en version
   **1.6.1**, avec son paquet Debian. L'outil qui prête sa clé de sécurité à

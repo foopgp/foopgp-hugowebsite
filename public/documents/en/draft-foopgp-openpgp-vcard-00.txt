@@ -1,3 +1,6 @@
+   OBSOLETE: this version is replaced by draft-foopgp-openpgp-vcard-01,
+   https://foopgp.org/documents/en/draft-foopgp-openpgp-vcard-01.txt
+
 
 
 

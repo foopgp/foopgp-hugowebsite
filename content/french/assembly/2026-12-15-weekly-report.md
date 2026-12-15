@@ -81,6 +81,12 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
   - « ⚿ Refermer ce message » referme un message ouvert ;
   - quand un correspondant signe avec un autre certificat, foomms propose de nouveau de le reconnaître, et va chercher ce certificat sur les serveurs ;
   - la recette de **foomms+** pour F-Droid suit la version 1.4.9 ; la demande d’entrée attend toujours la réponse de F-Droid.
+- **foocks, notre nouveau serveur de certificats**, est presque prêt à remplacer celui de <https://keys.foopgp.org/> (onak-foopgp). Écrit depuis le 3 décembre, il en est à la **version 0.0.7**, à l’essai sur un serveur de test ; son code est public : <https://github.com/foopgp/foocks>.
+  - il vérifie chaque signature, et ne garde un certificat que tant que des certifications le relient à la toile de confiance : pas de certificats empoisonnés ni impossibles à effacer, comme sur les anciens serveurs publics ;
+  - on y cherche un certificat par adresse courriel, par **nom exact**, ou par une partie de l’**identifiant d’entité** ;
+  - jusqu’à **100 certificats en une seule demande**, ce qui accélère le rafraîchissement d’un trousseau ;
+  - il sert lui-même ses pages : la recherche, la carte de visite tirée d’un certificat, les générateurs d’identifiant d’entité, et une **FAQ** qui explique PGP ID ;
+  - [À COMPLÉTER — JJB : date de la bascule de keys.foopgp.org vers foocks]
 - **foopgp.org** : près d’une centaine de **liens morts réparés** — liens internes, ancres, et liens vers des sites disparus remplacés par leur nouvelle adresse ou par une copie d’archive datée.
 - [À COMPLÉTER — JJB : keys.foopgp.org (onak 0.6.5.foopgp19, 3 décembre) signale désormais aux administrateurs une adresse courriel revendiquée par deux identités différentes — déployé ? à mentionner ?]
 
@@ -91,7 +97,7 @@ Liste non-exhaustive des tâches à réaliser ou chantiers en cours :
 - **beedjis** & **Comptabilité Ɉ** — tâche prioritaire en cours. (Drafts des Innovations et concepts sous-jacents : [ici](https://foopgp.org/documents/en/).)
 - **Comptabilité €** ([dépôt](https://codeberg.org/foopgp/foopgp-cashflow) git non-public) — automatiser la chaîne HelloAsso : les paiements se reprennent désormais par l’API de HelloAsso (de septembre à novembre), sans écraser les corrections faites à la main ; reste à la faire tourner seule, au plus près du temps réel, et à remercier automatiquement.
 - **Outil en ligne de commande pgpid** — Une complète revue de code est necessaie avant toute présentation à une communauté extérieure (Debian, LibrePGP).
-- **Serveur de certificats** ([onak-foopgp](https://codeberg.org/foopgp/onak) → <https://keys.foopgp.org/>) — durcissement et redondance.
+- **Serveur de certificats** (<https://keys.foopgp.org/>) — remplacer [onak-foopgp](https://codeberg.org/foopgp/onak) par [foocks](https://github.com/foopgp/foocks), désormais proche ; puis durcissement et redondance.
 - **Adresses de courriel** — publier les clés de `*@foopgp.org` par le mécanisme standard de découverte (WKD).
 - **Messagerie foomms** — L’édition **foomms+**, qui glisse l’historique des appels entre les messages (le magasin Google ne l’autorise pas à une messagerie), a été refusée par F-Droid faute de trois mois d’existence ; la demande est rouverte, en faisant valoir que l’application a déjà des utilisateurs et est déjà sur le Play Store.
 - **foodjis pour PC** — Le refaire plus sobre, avec les leçons de foodjis-android : moins de dépendances, une construction plus légère et plus rapide.

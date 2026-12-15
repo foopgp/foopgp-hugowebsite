@@ -127,10 +127,7 @@ Les [NitroKeys](https://www.nitrokey.com/) offrent une solution complète et sé
 
 Beaucoup de ces applications et outils nous étaient inconnus, tels que [Evolution](https://help.gnome.org/users/evolution/stable/index.html.fr). Ce stage nous a permis d'acquérir de nouvelles compétences et d'enrichir nos connaissances, notamment sur les clés PGP, que nous avons trouvées particulièrement intéressantes.
 
-Ci-dessous, une image d'Evolution avec la signature PGP et le chiffrement PGP entourés en rouge :
-![Evolution](/images/blog/2024/Evolution_message.jpg)
-
-On les sélectionne en ouvrant les options et en cochant 'Signer avec PGP' et 'Chiffrer avec PGP'.
+Dans Evolution, on sélectionne la signature et le chiffrement PGP en ouvrant les options et en cochant 'Signer avec PGP' et 'Chiffrer avec PGP'.
 ![Evolution](/images/blog/2024/Evolution_message1.jpg)
 
 ---
@@ -210,4 +207,3 @@ Ce début de stage a été une expérience extrêmement enrichissante pour nous.
 
 ---
 
-Si vous souhaitez consulter notre second rapport de stage, cliquez sur le lien suivant : [stage 2](/fr/blog/2025-01-07-experience-rapport-de-stage-2/)

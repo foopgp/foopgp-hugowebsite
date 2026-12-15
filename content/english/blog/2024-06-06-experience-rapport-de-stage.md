@@ -125,10 +125,7 @@ The [YubiKey](https://www.yubico.com/la-cle-yubikey/?lang=fr) is a hardware secu
 
 Many of these applications and tools were unknown to us, such as [Evolution](https://help.gnome.org/users/evolution/stable/index.html.fr). This internship allowed us to acquire new skills and enrich our knowledge, particularly about PGP keys, which we found particularly interesting.
 
-Below is an image of Evolution with the PGP signature and encryption highlighted in red:
-![Evolution](/images/blog/2024/Evolution_message.jpg)
-
-You select them by opening the options and checking 'Sign with PGP' and 'Encrypt with PGP'.
+In Evolution, you select PGP signing and encryption by opening the options and checking 'Sign with PGP' and 'Encrypt with PGP'.
 ![Evolution](/images/blog/2024/Evolution_message1.jpg)
 
 ---
@@ -211,4 +208,3 @@ This early stage of our internship has been an extremely enriching experience fo
 
 ---
 
-If you would like to read our second internship report, click on the following link: [internship 2](/blog/2025-01-07-experience-rapport-de-stage-2/)

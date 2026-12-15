@@ -176,5 +176,5 @@ This expression may use the [Schulze method](https://en.wikipedia.org/wiki/Schul
 
 *Adopted at the [extraordinary general meeting of Sunday 20 July 2025 in Pelleautier](/fr/assembly/2025-07-20-report-age/) and in effect since that date until further notice.*
 
-*[Previous internal regulations](../rules-of-procedures-old/)*
+*[Previous internal regulations](/fr/about/rules-of-procedures-old/)*
 

@@ -27,18 +27,18 @@ During our internship, we worked with various technologies and tools, greatly en
 
 * [**OpenPGP**](./#openpgp)
 * [**Pgpid**](./#pgpid)
-* [**Security Key**](./#clé-de-sécurité)
-  * [YubiKey](./#YubiKey)
+* [**Security Key**](./#yubikey)
+  * [YubiKey](./#yubikey)
   * [Nitrokey](./#nitrokey)
-* [**Email**](./#couriel)
+* [**Email**](./#evolution)
   * [Evolution](./#evolution)
-  * [K9mail](./#k9mail)
+  * [K9mail](./#k9-mail)
 * [**GitHub**](./#github)
 * [**Hugo**](./#hugo)
 * [**Codeberg**](./#codeberg)
 * [**Dolibarr**](./#dolibarr)
-* [**Summary**](./#resume)
-* [**Personal Opinion**](./#avis_personnel)
+* [**Summary**](./#summary)
+* [**Personal Opinion**](./#personal-opinion)
 
 ---
 
@@ -80,7 +80,7 @@ To learn more about [OpenPGP](/fr/about/openpgp/)
 ---
 
 ### Pgpid
-![logopgpid](/images/logos/foopgp_square.png)
+![logopgpid](/images/logos/foopgp_logo_square.png)
 
 [PgpId](https://codeberg.org/foopgp/pgpid) is a software suite that allows creating, saving on physical media, and retrieving unique digital identities based on the OpenPGP (Pretty Good Privacy) standard, which can be used to:
 
@@ -93,7 +93,7 @@ To learn more about [OpenPGP](/fr/about/openpgp/)
 
 Within the association, [Jean-Jacques](/fr/author/jean-jacques-brucker/) implemented this innovative system. It works as follows: when you create your [digital identity](/fr/solutions/pgp-id), it is [split](https://fr.wikipedia.org/wiki/Secret_r%C3%A9parti) into three separate QR codes. These QR codes are then printed for practical use.
 
-To access your digital identity, simply scan these three QR codes. Once scanned, the main private keys associated with your [OpenPGP](/fr/about/openpgp/) certificate are reconstructed. They can then be uploaded to security keys like [YubiKey](./#YubiKey) or [Nitrokey](./#nitrokey).
+To access your digital identity, simply scan these three QR codes. Once scanned, the main private keys associated with your [OpenPGP](/fr/about/openpgp/) certificate are reconstructed. They can then be uploaded to security keys like [YubiKey](./#yubikey) or [Nitrokey](./#nitrokey).
 
 These security keys allow the use of the private keys of your [digital identity](/fr/solutions/pgp-id) without allowing any direct access to them. Each use may require a PIN code. After three consecutive incorrect PIN attempts, the key locks. It can be unlocked with another code (PUK); otherwise, it erases its data. You will then need to reset it to restart the QR code scanning.
 
@@ -116,7 +116,7 @@ The [YubiKey](https://www.yubico.com/la-cle-yubikey/?lang=fr) is a hardware secu
 ### Nitrokey
 ![visuelnitrokey](/images/blog/2024/nitrokey_image.jpeg)
 
-[NitroKeys](https://www.nitrokey.com/) offer a comprehensive and secure solution to protect [digital identities](/fr/solutions/pgp-id) and sensitive data. Their use significantly enhances the security of systems and information while remaining practical and accessible to users. They are almost identical to the [YubiKey](./#YubiKey).
+[NitroKeys](https://www.nitrokey.com/) offer a comprehensive and secure solution to protect [digital identities](/fr/solutions/pgp-id) and sensitive data. Their use significantly enhances the security of systems and information while remaining practical and accessible to users. They are almost identical to the [YubiKey](./#yubikey).
 
 ---
 

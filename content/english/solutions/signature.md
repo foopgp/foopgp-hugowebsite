@@ -30,7 +30,7 @@ OpenPGP digital signatures are a common method to ensure the authenticity of dat
 ### Using OpenPGP Signatures
 
 1. **Installation and Configuration**
-   - Users must install compatible OpenPGP software (such as [K9-Mail](/fr/solutions/theme-email/./#k9-mail), FairEmail, [Evolution](/fr/solutions/theme-email/./#evolution), Thunderbird, ...).
+   - Users must install compatible OpenPGP software (such as [K9-Mail](/fr/solutions/theme-email/#clients-mail-compatibles-openpgp), FairEmail, [Evolution](/fr/solutions/theme-email/#clients-mail-compatibles-openpgp), Thunderbird, ...).
    - Generate private keys and a public certificate with **pgpid-gen**.
    - Share or publish the public certificate.
    - Import private keys into a security device (YubiKey, NitroKey, ...) with **pgpid-qrscan**.

@@ -25,7 +25,7 @@ contact:
 
   - name : "info@formaintinfo.com"
     icon : "ti-email" # icon pack : https://themify.me/themify-icons
-    link : "maito:info@formaintinfo.com"
+    link : "mailto:info@formaintinfo.com"
 
 type: "partner"
 ---

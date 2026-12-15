@@ -27,7 +27,7 @@ Les signatures numériques OpenPGP (Pretty Good Privacy) sont une méthode coura
 ### Utilisation des Signatures OpenPGP
 
 1. **Installation et Configuration**
-   - Les utilisateurs doivent installer un logiciel OpenPGP compatible (comme [K9-Mail](/fr/solutions/theme-email/./#k9-mail), FairEmail, [Evolution](/fr/solutions/theme-email/./#evolution), Thunderbird, ...).
+   - Les utilisateurs doivent installer un logiciel OpenPGP compatible (comme [K9-Mail](/fr/solutions/theme-email/#clients-mail-compatibles-openpgp), FairEmail, [Evolution](/fr/solutions/theme-email/#clients-mail-compatibles-openpgp), Thunderbird, ...).
    - Génération de clés privées et d'un certificat publique avec **pgpid-gen**.
    - Partage ou publication du certificat publique.
    - Importation des clés privées dans une clé de sécurité (Yubikey, NitroKey,

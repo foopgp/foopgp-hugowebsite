@@ -20,7 +20,7 @@ contact:
 
   - name : "contact@souffledor.fr"
     icon : "ti-email" # icon pack : https://themify.me/themify-icons
-    link : "maito:contact@souffledor.fr"
+    link : "mailto:contact@souffledor.fr"
 
 type: "partner"
 ---

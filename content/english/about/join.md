@@ -1,4 +1,5 @@
 ---
+aliases: ["/about/donate/"]
 title: "Invest"
 lang: en
 draft: false
@@ -88,8 +89,8 @@ Let us now refine:
 - Downward, then upward pressure: not everyone holds €32,102.19 on average in their bank account... [^momentum]
 - Upward pressure: the dji is the social share of a company that produces innovations such as [**PGP ID**](/blog/2026-01-19-djibian-release/) and [**Djibian**](/solutions/djibian/). These products take on (among others) the market shares of Microsoft and Apple, that is (for those two alone): [7,200 billion in combined market capitalisation (in 2025)](https://www.clubic.com/actualite-574953-non-apple-et-microsoft-ne-connaissent-pas-la-crise.html).
 
-[^RI4]: Article 4 of our [rules of procedures](/about/rules-of-procedures/#article-4---modalités-relatives-aux-jetons-de-pouvoir-confer-article-10bis-des-statuts): <https://foopgp.org/about/rules-of-procedures/>
-[^RI5]: Article 5 of our [rules of procedures](/about/rules-of-procedures/#article-5--émission-universelle-de-nouveaux-jetons-confer-article-10bis-des-statuts): <https://foopgp.org/about/rules-of-procedures/>
+[^RI4]: Article 4 of our [rules of procedures](/about/rules-of-procedures/#article-4--terms-relating-to-power-tokens-see-article-10bis-of-the-bylaws): <https://foopgp.org/about/rules-of-procedures/>
+[^RI5]: Article 5 of our [rules of procedures](/about/rules-of-procedures/#article-5--universal-issuance-of-new-tokens-see-article-10bis-of-the-bylaws): <https://foopgp.org/about/rules-of-procedures/>
 [^momentum]: momentum: ~99% of eurozone citizens have an interest in adopting the dji, precisely because they sit below that average. Compared to the euro, an additional upward pressure will appear when, even for the wealthiest ~1%, what we produce is bought in ***our*** currency — emancipating — rather than in ***their*** currency, which costs them nothing (or close to nothing, cf. the Cantillon effect).
 
 

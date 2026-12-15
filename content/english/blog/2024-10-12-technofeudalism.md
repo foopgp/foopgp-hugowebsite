@@ -23,7 +23,7 @@ Varoufakis](//en.wikipedia.org/wiki/Yanis_Varoufakis),
 Keucheyan](//fr.wikipedia.org/wiki/Razmig_Keucheyan), and others
 are reading the socio-economic situation in a way that strikingly echoes
 the analysis we lay out in [our
-white paper](//foopgp.org/blog/2024-08-15-whitepaper-part1/):
+white paper](//foopgp.org/fr/blog/2024-08-15-whitepaper-part1/):
 
 {{< video src="/largefiles/videos/blast/LE CAPITALISME EST DEJA MORT.mp4" type="video/mp4" >}}
 
@@ -31,7 +31,7 @@ Note that while a growing number of us[^others] can see that the current
 economic system is driving us straight into a wall — with the underlying risk
 of nothing less than the end of humanity — the foopgp organisation is one of
 the few proposing [a fundamental and relevant part of the
-solution](//foopgp.org/blog/2024-09-01-whitepaper-part2/).
+solution](//foopgp.org/fr/blog/2024-09-01-whitepaper-part2/).
 
 ---
 

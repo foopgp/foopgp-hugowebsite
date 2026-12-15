@@ -178,4 +178,4 @@ The association undertakes to present its records and accounting documents on an
 
 *Adopted at the [extraordinary general meeting of Sunday 20 July 2025 in Pelleautier](/fr/assembly/2025-07-20-report-age/), and in effect from that date until further notice.*
 
-*[Previous bylaws](../status-old/)*
+*[Previous bylaws](/fr/about/status-old/)*

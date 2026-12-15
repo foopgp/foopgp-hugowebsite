@@ -24,7 +24,7 @@ contact:
 
   - name : "contact@sun-valley-systems.fr"
     icon : "ti-email" # icon pack : https://themify.me/themify-icons
-    link : "maito:contact@sun-valley-systems.fr"
+    link : "mailto:contact@sun-valley-systems.fr"
 
 type: "partner"
 ---

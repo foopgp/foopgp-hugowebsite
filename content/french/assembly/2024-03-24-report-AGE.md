@@ -108,7 +108,7 @@ Les participants se remercient et la séance est clôturée à 18h05.
 ---
 
 Trois (3) annexes au présent procès-verbal :
-* [Statuts modifiés](../../about/status-2/)
-* [Règlement intérieur modifié](../../about/rules-of-procedures-2/)
-* [Tableau récapitulatif des valeurs des paramètres de fonctionnement](../../about/rules-parameters-2/)
+* [Statuts modifiés](../../about/status-old/)
+* [Règlement intérieur modifié](../../about/rules-of-procedures-old/)
+* [Tableau récapitulatif des valeurs des paramètres de fonctionnement](../../about/rules-parameters/)
 

@@ -1,4 +1,5 @@
 ---
+aliases: ["/fr/about/donate/"]
 title: "Investir"
 lang: fr
 draft: false

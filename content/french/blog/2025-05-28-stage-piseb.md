@@ -783,7 +783,7 @@ Documentation :
 
 - [https://live-team.pages.debian.net/live-manual/html/live-manual/index.fr.html](https://live-team.pages.debian.net/live-manual/html/live-manual/index.fr.html)
 
-- [file:///usr/share/doc/live-manual/html/live-manual.fr.html](file:///usr/share/doc/live-manual/html/live-manual.fr.html)
+- `/usr/share/doc/live-manual/html/live-manual.fr.html` (copie locale, paquet `live-manual`)
 
 ## Signer ses commit
 

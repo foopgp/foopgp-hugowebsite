@@ -529,7 +529,7 @@ compte les jetons de pouvoir et devra si possible utiliser la méthode de
 Shulze[^Shulze], confer article 9 du règlement intérieur[^RI9]:
 
 [^Shulze]: [Méthode de Schulze / Wikipedia](https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Schulze)
-[^RI9]: https://foopgp.org/fr/about/rules-of-procedures/#article-9--expression-de-la-volont%C3%A9-des-membres-confer-article-10bis-et-article-11-des-statuts
+[^RI9]: https://foopgp.org/fr/about/rules-of-procedures/#article-9--expression-de-la-volont%C3%A9-des-adh%C3%A9rents-confer-article-10bis-et-article-11-des-statuts
 
 #### Vote polynomial de Condorcet
 

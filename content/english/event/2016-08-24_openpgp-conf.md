@@ -19,7 +19,7 @@ audience: "🎖️🎖️🎖️ for engineers & hackers"
 # entry fee
 fee: "100€ to 450€"
 # apply url
-apply_url: "https://openpgp-conf.org/registration.html"
+apply_url: "https://web.archive.org/web/20170210085054/https://openpgp-conf.org/"
 # Event language
 lang: en
 # event speaker
@@ -76,9 +76,9 @@ Topics are:
 
 The full program is available at:
 
-  [https://openpgp-conf.org/program.html](https://openpgp-conf.org/program.html)
+  [https://openpgp-conf.org/program.html](https://web.archive.org/web/20161120080823/https://openpgp-conf.org/program.html)
 
 More information has been published at the conference site:
 
-  [https://openpgp-conf.org/](https://openpgp-conf.org/)
+  [https://openpgp-conf.org/](https://web.archive.org/web/20170210085054/https://openpgp-conf.org/)
 

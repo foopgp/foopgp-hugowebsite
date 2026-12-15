@@ -155,7 +155,7 @@ And to read [encrypted](/fr/solutions/encryption) emails via [OpenKeychain](http
 ### GitHub
 ![logogithub](/images/blog/2024/github.png)
 
-On [GitHub](https://github.com/), we hosted our portfolios ([Mael's portfolio](https://maelbts.github.io/PortfolioSIO/), [Evyn's portfolio](https://hankloche.github.io/PORTFOLIO/)) and added our PGP and SSH keys. This allowed us to understand the importance of version control and key security. GitHub also helped us collaborate effectively on various projects.
+On [GitHub](https://github.com/), we hosted our portfolios ([Mael's portfolio](https://web.archive.org/web/20240814110140/https://maelbts.github.io/PortfolioSIO/), [Evyn's portfolio](https://hankloche.github.io/PORTFOLIO/)) and added our PGP and SSH keys. This allowed us to understand the importance of version control and key security. GitHub also helped us collaborate effectively on various projects.
 
 ---
 

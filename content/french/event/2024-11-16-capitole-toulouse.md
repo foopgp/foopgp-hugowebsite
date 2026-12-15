@@ -12,7 +12,7 @@ description : "Week-end dédié au logiciel libre à Toulouse. L'évènement a a
 # Event image
 image: "images/events/logo-cdl.png"
 # location
-location: "[Toulouse  🇫🇷](https://capitoledulibre.org/venir/)"
+location: "[Toulouse  🇫🇷](https://web.archive.org/web/20241114121422/https://capitoledulibre.org/venir/)"
 # expected attendees
 audience: "Pour tous."
 # entry fee
@@ -22,7 +22,7 @@ apply_url: "https://tickets.capitoledulibre.org/cdl/2024/"
 lang: fr
 ---
 
-**Le week-end du 16 & 17 novembre 2024**, l'association **foopgp** était présente au village associatif du [Capitole du Libre](https://capitoledulibre.org/) à [Toulouse](https://capitoledulibre.org/venir/).
+**Le week-end du 16 & 17 novembre 2024**, l'association **foopgp** était présente au village associatif du [Capitole du Libre](https://capitoledulibre.org/) à [Toulouse](https://web.archive.org/web/20241114121422/https://capitoledulibre.org/venir/).
 
 ---
 
@@ -32,21 +32,21 @@ Cela a été l'occasion de
 - apprendre à utiliser des clés de sécurités telle que la Yubikey ou la Nitrokey
 - découvrir et acheter des livres en rapport avec notre activité :
     - [Une vraie démocratie pour l’humanité – L’Espoyr](https://www.lysbleueditions.com/produit/une-vraie-democratie-pour-lhumanite-lespoyr-lespoir/)
-    - [Internet : ce qui nous échappe / Coline TISON](https://www.yvesmichel.org/livre/internet-ce-qui-nous-echappe-2/)
-    - [L’Homme post-numérique / François de Bernard](https://www.yvesmichel.org/livre/l-homme-post-numerique/)
-    - [Commerce mondial : la démocratie confisquée](https://www.yvesmichel.org/livre/commerce-mondial-la-democratie-confisquee-2/)
-    - [Le Poison des intérêts : sortons d’une imposture ruineuse ! / Margrit Kennedy](https://www.yvesmichel.org/livre/le-poison-des-interets-sortons-d-une-imposture-ruineuse/)
-    - [La fin du capitalisme… et après ? / Lucien Pfeiffer](https://www.yvesmichel.org/livre/la-fin-du-capitalisme-et-apres-2/)
-    - [Des énergies citoyennes / Patrick NORYNBERG](https://www.yvesmichel.org/livre/des-energies-citoyennes-2/)
-    - [Scénarios pour la transformation sociétale / Adam M. KAHANE](https://www.yvesmichel.org/livre/scenarios-pour-la-transformation-societale-2/)
-    - [Climat, crises : comment transformer nos territoires / The Shift Project](https://www.yvesmichel.org/livre/climat-crises-comment-transformer-nos-territoires/)
-    - [Vers la résilience des territoires / The Shift Project](https://www.yvesmichel.org/livre/vers-la-resilience-des-territoires/)
-    - [Vers la résilience alimentaire / Les Greniers d’Abondance](https://www.yvesmichel.org/livre/vers-la-resilience-alimentaire-2/)
-    - [Vers une éco-industrie locale / Luc DANDO](https://www.yvesmichel.org/livre/vers-une-eco-industrie-locale-2/)
-    - [Une Boussole pour vivre ensemble](https://www.yvesmichel.org/livre/boussole-pour-vivre-ensemble/)
-    - [Le Codéveloppement professionnel - Guide du facilitateur](https://www.yvesmichel.org/livre/codeveloppement-professionnel-le/)
-    - [Une Monnaie au service du Bien commun / Philippe DERUDDER](https://www.yvesmichel.org/livre/monnaie-au-service-du-bien-commun-une/)
-    - [Revenu de base : un outil pour construire le XXIe siècle](https://www.yvesmichel.org/livre/revenu-de-base-le-un-outil-pour-construire-le-xxie-siecle-2/)
+    - [Internet : ce qui nous échappe / Coline TISON](https://web.archive.org/web/20250711114306/https://www.yvesmichel.org/livre/internet-ce-qui-nous-echappe-2/)
+    - [L’Homme post-numérique / François de Bernard](https://web.archive.org/web/20250512160803/https://www.yvesmichel.org/livre/l-homme-post-numerique/)
+    - [Commerce mondial : la démocratie confisquée](https://web.archive.org/web/20250420193921/https://www.yvesmichel.org/livre/commerce-mondial-la-democratie-confisquee-2/)
+    - [Le Poison des intérêts : sortons d’une imposture ruineuse ! / Margrit Kennedy](https://web.archive.org/web/20250512150229/https://www.yvesmichel.org/livre/le-poison-des-interets-sortons-d-une-imposture-ruineuse/)
+    - [La fin du capitalisme… et après ? / Lucien Pfeiffer](https://web.archive.org/web/20250715135923/https://www.yvesmichel.org/livre/la-fin-du-capitalisme-et-apres-2/)
+    - [Des énergies citoyennes / Patrick NORYNBERG](https://web.archive.org/web/20250620153917/https://www.yvesmichel.org/livre/des-energies-citoyennes-2/)
+    - [Scénarios pour la transformation sociétale / Adam M. KAHANE](https://web.archive.org/web/20250516014405/https://www.yvesmichel.org/livre/scenarios-pour-la-transformation-societale-2/)
+    - [Climat, crises : comment transformer nos territoires / The Shift Project](https://web.archive.org/web/20221220081123/https://www.yvesmichel.org/livre/climat-crises-comment-transformer-nos-territoires/)
+    - [Vers la résilience des territoires / The Shift Project](https://web.archive.org/web/20220309082957/https://www.yvesmichel.org/livre/vers-la-resilience-des-territoires/)
+    - [Vers la résilience alimentaire / Les Greniers d’Abondance](https://web.archive.org/web/20241207183749/https://www.yvesmichel.org/livre/vers-la-resilience-alimentaire-2/)
+    - [Vers une éco-industrie locale / Luc DANDO](https://web.archive.org/web/20250622013021/https://www.yvesmichel.org/livre/vers-une-eco-industrie-locale-2/)
+    - [Une Boussole pour vivre ensemble](https://web.archive.org/web/20250516020919/https://www.yvesmichel.org/livre/boussole-pour-vivre-ensemble/)
+    - [Le Codéveloppement professionnel - Guide du facilitateur](https://web.archive.org/web/20250420071239/https://www.yvesmichel.org/livre/codeveloppement-professionnel-le/)
+    - [Une Monnaie au service du Bien commun / Philippe DERUDDER](https://web.archive.org/web/20250419153710/https://www.yvesmichel.org/livre/monnaie-au-service-du-bien-commun-une/)
+    - [Revenu de base : un outil pour construire le XXIe siècle](https://web.archive.org/web/20250513233005/https://www.yvesmichel.org/livre/revenu-de-base-le-un-outil-pour-construire-le-xxie-siecle-2/)
 
 
 Nous vous remercions d'avoir été nombreux à venir à notre stand.

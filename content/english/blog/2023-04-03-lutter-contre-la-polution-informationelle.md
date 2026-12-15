@@ -86,7 +86,7 @@ this recommendation to all the people in the world 😋.
 
 In order not to lose our human singularity, two paths emerge:
 
-* Reject progress. That is, [prohibit](https://www.numerama.com/tech/1324324-litalie-reclame-larret-de-chatgpt-au-nom-du-rgpd.html), through [ever more complex and imperfect laws](https://www.europarl.europa.eu/news/fr/headlines/society/20201015STO89417/regles-sur-l-ia-ce-que-veut-le-parlement-europeen).
+* Reject progress. That is, [prohibit](https://www.numerama.com/tech/1324324-litalie-reclame-larret-de-chatgpt-au-nom-du-rgpd.html), through [ever more complex and imperfect laws](https://web.archive.org/web/20230601123804/https://www.europarl.europa.eu/news/fr/headlines/society/20201015STO89417/regles-sur-l-ia-ce-que-veut-le-parlement-europeen).
 * Continue the work of [Philip Zimmermann](https://en.wikipedia.org/wiki/Phil_Zimmermann) or [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) to be able to apply all the four rules stated above.
 
 While some people seem to try to do the first way,

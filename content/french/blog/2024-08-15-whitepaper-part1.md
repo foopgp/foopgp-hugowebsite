@@ -142,13 +142,13 @@ vicieux qui accroît les inégalités et qu'aucune politique de redistribution n
 > [usage](https://fr.wikipedia.org/wiki/Droit_d'usage)[^2], ce qui rejoint la notion de
 > *possession* de [Proudhon](https://fr.wikipedia.org/wiki/Pierre-Joseph_Proudhon) dans
 > *[Qu\'est-ce que la propriété
-> ?](https://fr.wikipedia.org/wiki/Qu'est-ce_que_la_propriété_?)*. Hors de la [propriété
+> ?](https://fr.wikipedia.org/wiki/Qu%27est-ce_que_la_propri%C3%A9t%C3%A9_%3F)*. Hors de la [propriété
 > publique](https://fr.wikipedia.org/wiki/propriété_publique) et de la [propriété
 > privée](https://fr.wikipedia.org/wiki/propriété_privée), les communs forment une troisième
 > voie. [Elinor Ostrom](https://fr.wikipedia.org/wiki/Elinor_Ostrom) a obtenu un [Prix Nobel
 > d'économie](https://fr.wikipedia.org/wiki/Prix_Nobel_d’économie) pour ses travaux sur les
 > [biens communs](https://fr.wikipedia.org/wiki/biens_communs). Elle parle de [faisceaux de
-> droits](https://fr.wikipedia.org/wiki/Faisceau_de_droit) pour caractériser la propriété
+> droits](https://en.wikipedia.org/wiki/Bundle_of_rights) pour caractériser la propriété
 > commune[^3].
 > 
 > Selon [Benjamin Coriat](https://fr.wikipedia.org/wiki/Benjamin_Coriat), il ne faut pas

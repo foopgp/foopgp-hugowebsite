@@ -157,7 +157,7 @@ Et pour lire les mails [chiffrés](/fr/solutions/encryption) via [OpenKeychain](
 ### GitHub
 ![logogithub](/images/blog/2024/github.png)
 
-Sur [GitHub](https://github.com/), nous avons hébergé notre portfolio ([portfiolo de Mael](https://maelbts.github.io/PortfolioSIO/) , [portfolio de Evyn](https://hankloche.github.io/PORTFOLIO/)) et ajouté nos clés PGP et SSH. Cela nous a permis de comprendre l'importance de la gestion de versions et de la sécurité des clés. GitHub nous a également aidés à collaborer efficacement sur divers projets.
+Sur [GitHub](https://github.com/), nous avons hébergé notre portfolio ([portfiolo de Mael](https://web.archive.org/web/20240814110140/https://maelbts.github.io/PortfolioSIO/) , [portfolio de Evyn](https://hankloche.github.io/PORTFOLIO/)) et ajouté nos clés PGP et SSH. Cela nous a permis de comprendre l'importance de la gestion de versions et de la sécurité des clés. GitHub nous a également aidés à collaborer efficacement sur divers projets.
 
 ---
 

@@ -45,7 +45,7 @@ sont associées[^rappelasym] :
 
 [^rappelasym]: En Informatique, la sécurité repose très souvent sur la cryptographie asymétrique, laquelle nécessite une non-divulgation parfaite du contenu de la partie privée d'une clé asymétrique (eg: RSA, ed25519, etc.), que l'on appelle aussi "clé privée".*
 
-[^passport]: Passeports conformes aux [normes "MRP"](https://en.wikipedia.org/wiki/Machine-readable_passport), [ICAO 9303](https://www.icao.int/publications/Documents/9303_p1_cons_fr.pdf) ou ISO/IEC 7501.
+[^passport]: Passeports conformes aux [normes "MRP"](https://en.wikipedia.org/wiki/Machine-readable_passport), [ICAO 9303](https://web.archive.org/web/20250117231912/https://www.icao.int/publications/Documents/9303_p1_cons_fr.pdf) ou ISO/IEC 7501.
 
 [^Shamir]: [Partage de clé secrète de Shamir / Wikipedia](https://fr.wikipedia.org/wiki/Partage_de_cl%C3%A9_secr%C3%A8te_de_Shamir).
 

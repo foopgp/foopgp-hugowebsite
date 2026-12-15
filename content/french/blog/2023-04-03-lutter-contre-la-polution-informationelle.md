@@ -96,7 +96,7 @@ cette recommandation à tous les individus du monde 😋.
 
 Pour ne pas perdre notre singularité humaine, deux voies se dégagent :
 
-* Refuser le progrès. C'est-à-dire [interdire](https://www.numerama.com/tech/1324324-litalie-reclame-larret-de-chatgpt-au-nom-du-rgpd.html), au travers de [lois toujours plus complexes et imparfaites](https://www.europarl.europa.eu/news/fr/headlines/society/20201015STO89417/regles-sur-l-ia-ce-que-veut-le-parlement-europeen).
+* Refuser le progrès. C'est-à-dire [interdire](https://www.numerama.com/tech/1324324-litalie-reclame-larret-de-chatgpt-au-nom-du-rgpd.html), au travers de [lois toujours plus complexes et imparfaites](https://web.archive.org/web/20230601123804/https://www.europarl.europa.eu/news/fr/headlines/society/20201015STO89417/regles-sur-l-ia-ce-que-veut-le-parlement-europeen).
 * Poursuivre les travaux de [Philip Zimmermann](https://fr.wikipedia.org/wiki/Philip_Zimmermann) ou [Linus Torvalds](https://fr.wikipedia.org/wiki/Linus_Torvalds) pour pouvoir appliquer l'ensemble des quatre règles énoncées plus haut.
 
 Tandis que certains semblent s'efforcer dans la première voie,

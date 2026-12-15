@@ -77,7 +77,7 @@ None of this is foopgp-specific. We hope these improvements will make their way 
 
 ## Under the hood: how the rendering works
 
-HTML rendering was extracted into a minimal **[Mustache](https://en.wikipedia.org/wiki/Mustache_\(template_system\))-style templating engine** — 200 lines of C, no external dependency, no server-side JavaScript. Two templates ship in the package:
+HTML rendering was extracted into a minimal **[Mustache](https://en.wikipedia.org/wiki/Mustache_%28template_system%29)-style templating engine** — 200 lines of C, no external dependency, no server-side JavaScript. Two templates ship in the package:
 
 - **`vanilla`** — the legacy output (`<pre>` monospace), rendered from a template instead of being hardcoded in C. An operator who prefers the historical look keeps it.
 - **`foopgp`** — the two-column layout you just saw. This is our package default.

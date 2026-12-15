@@ -102,7 +102,7 @@ Total created: 187.338852 Ɉ	-	Total certified created: 81.095877 Ɉ / 187.33885
   - Kleopatra en plus de Seahorse pour les indécrottables utilisateurs de Windows !?
   - Mettre par défaut des applications de manipulation multimédia (Gimp, Inkscape, Shotcut, Shotwell) ?
   - Faire en sorte d'avoir de bon sources.list après l'install.
-- Actualisation du stock en dépôt vente de livre de notre partenaire Yves Michel, rentrée notamment d'un livre fortement lié à notre activité, et que nous devrions bien revendre : <https://www.yvesmichel.org/livre/effondrement-20-scenarios-possibles-2/>
+- Actualisation du stock en dépôt vente de livre de notre partenaire Yves Michel, rentrée notamment d'un livre fortement lié à notre activité, et que nous devrions bien revendre : [https://www.yvesmichel.org/livre/effondrement-20-scenarios-possibles-2/](https://web.archive.org/web/20251217115231/https://www.yvesmichel.org/livre/effondrement-20-scenarios-possibles-2/)
 - Prise de contact et premiers échanges avec [Marc Chantreux](https://github.com/eiro) (Université et recherche Strasbourg) et  Bastien Guerry (DINUM, [BlueHats](https://bluehats.world/about/)).
 - Gestion des listes de diffusions, création d'une nouvelle mailing list pour ne pas spammer ceux qui nous suivent avec des choses trop techniques.
 - Travail sur les modifications de statuts et de règlement intérieur :  

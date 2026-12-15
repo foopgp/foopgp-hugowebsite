@@ -10,8 +10,6 @@ email: ""
 # portrait
 image: "images/friends/avatar_dgg128.jpg"
 social:
-  - icon : "ti-twitter-alt" # themify icon pack : https://themify.me/themify-icons
-    link : "https://twitter.com/gouttegd"
   - icon : "ti-github" # themify icon pack : https://themify.me/themify-icons
     link : "https://github.com/gouttegd"
   - icon : "ti-gnupg"

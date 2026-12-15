@@ -200,7 +200,7 @@ La « carte OpenPGP » est juste une spécification ; tout le monde peut l
 
 
 
-Actuellement, l’implémentation la plus répandue est réalisée sur la carte [BasicCard](http://www.zeitcontrol.de/en/products/chip-cards/processor-chip-cards/basiccard) de ZeitControl, une carte à puce programmable en BASIC. Elle est distribuée par [Kernel Concepts](http://shop.kernelconcepts.de/product_info.php?cPath=1_26&products_id=42).  La [Free Software Foundation Europe](http://www.fsfe.org/) fournit également à tous ses nouveaux *fellows* un [exemplaire personnalisé de cette carte](http://wiki.fsfe.org/FellowshipSmartCard), aux couleurs de la FSFE et sérigraphié au nom de l’adhérent.
+Actuellement, l’implémentation la plus répandue est réalisée sur la carte [BasicCard](http://www.zeitcontrol.de/en/products/chip-cards/processor-chip-cards/basiccard) de ZeitControl, une carte à puce programmable en BASIC. Elle est distribuée par [Kernel Concepts](https://web.archive.org/web/20140807185632/http://shop.kernelconcepts.de/product_info.php?cPath=1_26&products_id=42&language=en).  La [Free Software Foundation Europe](http://www.fsfe.org/) fournit également à tous ses nouveaux *fellows* un [exemplaire personnalisé de cette carte](https://web.archive.org/web/20140821/http://wiki.fsfe.org/FellowshipSmartCard), aux couleurs de la FSFE et sérigraphié au nom de l’adhérent.
 
 
 
@@ -208,11 +208,11 @@ Actuellement, l’implémentation la plus répandue est réalisée sur la carte 
 
 
 
-Le [CryptoStick](https://www.assembla.com/spaces/cryptostick/wiki/Home) est un autre token USB formé d’une carte OpenPGP physique (celle de ZeitControl, _a priori_) embarquée dans un boîtier USB. Le projet [envisage](https://www.crypto-stick.com/2013/project-roadmap) aussi de créer une version basée sur Gnuk.
+Le [CryptoStick](https://web.archive.org/web/20160308094318/https://www.assembla.com/spaces/cryptostick/wiki/Home) est un autre token USB formé d’une carte OpenPGP physique (celle de ZeitControl, _a priori_) embarquée dans un boîtier USB. Le projet [envisage](https://www.crypto-stick.com/2013/project-roadmap) aussi de créer une version basée sur Gnuk.
 
 
 
-Il existe aussi [plusieurs](https://github.com/FluffyKaon/OpenPGP-Card) [implémentations](http://sourceforge.net/projects/javacardopenpgp/) ciblant des [[Java Card]]s (cartes à puce programmables en Java). La [YubiKey NEO](http://www.yubico.com/products/yubikey-hardware/yubikey-neo/) en contient une, désactivée par défaut — Yubico fournit [les instructions pour l’activer](http://www.yubico.com/2012/12/yubikey-neo-openpgp/).
+Il existe aussi [plusieurs](https://github.com/FluffyKaon/OpenPGP-Card) [implémentations](http://sourceforge.net/projects/javacardopenpgp/) ciblant des [[Java Card]]s (cartes à puce programmables en Java). La [YubiKey NEO](https://web.archive.org/web/20140816000824/http://www.yubico.com/products/yubikey-hardware/yubikey-neo/) en contient une, désactivée par défaut — Yubico fournit [les instructions pour l’activer](http://www.yubico.com/2012/12/yubikey-neo-openpgp/).
 
 
 
@@ -233,7 +233,7 @@ Il existe une grande variété de lecteurs, voici les principaux points à consi
 
 
 
-**Clavier intégré ?** Un petit nombre de lecteurs contiennent un clavier intégré permettant de saisir le PIN directement sur le lecteur (par exemple [le SPR 332 de SCM Microsystems](http://www.scm-pc-card.de/index.php?page=product&function=show_product&lang=en&product_id=670)). L’intérêt en termes de sécurité est que dans ce cas, le PIN ne passe jamais par l’ordinateur et n’est pas susceptible d’être enregistré par un éventuel _keylogger_ ou autre logiciel malveillant. Attention, le clavier ne comprend la plupart du temps que des chiffres, interdisant la saisie d’un PIN qui ne serait pas entièrement numérique ; certains de ces lecteurs limitent aussi la longueur maximale du PIN, qui peut être plus courte que ce qu’autorise la carte OpenPGP.
+**Clavier intégré ?** Un petit nombre de lecteurs contiennent un clavier intégré permettant de saisir le PIN directement sur le lecteur (par exemple [le SPR 332 de SCM Microsystems](https://web.archive.org/web/20140821/http://www.scm-pc-card.de/index.php?page=product&function=show_product&lang=en&product_id=670)). L’intérêt en termes de sécurité est que dans ce cas, le PIN ne passe jamais par l’ordinateur et n’est pas susceptible d’être enregistré par un éventuel _keylogger_ ou autre logiciel malveillant. Attention, le clavier ne comprend la plupart du temps que des chiffres, interdisant la saisie d’un PIN qui ne serait pas entièrement numérique ; certains de ces lecteurs limitent aussi la longueur maximale du PIN, qui peut être plus courte que ce qu’autorise la carte OpenPGP.
 
 
 
@@ -241,7 +241,7 @@ Il existe une grande variété de lecteurs, voici les principaux points à consi
 
 
 
-Un autre point important est bien sûr la prise en charge du lecteur sous votre système. La question des pilotes sera abordée dans la section suivante, mais disons tout de suite que sous GNU/Linux, vous vous simplifierez probablement la tâche en choisissant un lecteur conforme à la norme CCID (_Chip/Card Interface Device_). Le [pilote ccid](https://pcsclite.alioth.debian.org/ccid.html) prend en charge une grande partie de ces lecteurs et ses développeurs tiennent à jour [des listes des lecteurs pris en charge ou non](https://pcsclite.alioth.debian.org/ccid.html#readers) — et indiquent en plus pour chaque lecteur les problèmes potentiels comme l’absence de gestion des _extended APDU_.
+Un autre point important est bien sûr la prise en charge du lecteur sous votre système. La question des pilotes sera abordée dans la section suivante, mais disons tout de suite que sous GNU/Linux, vous vous simplifierez probablement la tâche en choisissant un lecteur conforme à la norme CCID (_Chip/Card Interface Device_). Le [pilote ccid](https://ccid.apdu.fr/) prend en charge une grande partie de ces lecteurs et ses développeurs tiennent à jour [des listes des lecteurs pris en charge ou non](https://ccid.apdu.fr/#readers) — et indiquent en plus pour chaque lecteur les problèmes potentiels comme l’absence de gestion des _extended APDU_.
 
 
 
@@ -283,7 +283,7 @@ Le _middleware_ PCSC-Lite
 
 
 
-[PCSC-Lite](http://pcsclite.alioth.debian.org/pcsclite.html) est une implémentation libre pour systèmes Unix-like (y compris Mac OS X) de l’API Windows SCard, introduite dans Windows XP/Windows Server 2003 et normalisée par la suite sous le nom de [spécification PC/SC](http://www.pcscworkgroup.com/specifications/overview.php).
+[PCSC-Lite](https://pcsclite.apdu.fr/) est une implémentation libre pour systèmes Unix-like (y compris Mac OS X) de l’API Windows SCard, introduite dans Windows XP/Windows Server 2003 et normalisée par la suite sous le nom de [spécification PC/SC](https://pcscworkgroup.com/specifications/).
 
 
 
@@ -328,7 +328,7 @@ GnuPG
 
 
 
-GnuPG est bien entendu la principale application utilisatrice de la carte OpenPGP et c’est la seule qui sera abordée dans cet article.  Sachez néanmoins que d’autres applications peuvent exploiter cette carte. En effet, quoique développée spécifiquement pour les besoins de GnuPG, la carte OpenPGP est compatible avec le [standard PKCS\#15](http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-15-cryptographic-token-information-format.htm), qui définit une manière commune de stocker et d’accéder à des données cryptographiques sur une carte à puce. En fait, on peut voir la carte OpenPGP comme une carte PKCS\#15, avec quelques spécificités propres à OpenPGP en plus. (Réciproquement, GnuPG peut aussi exploiter des cartes PKCS\#15 standards en plus de « sa » carte OpenPGP.)
+GnuPG est bien entendu la principale application utilisatrice de la carte OpenPGP et c’est la seule qui sera abordée dans cet article.  Sachez néanmoins que d’autres applications peuvent exploiter cette carte. En effet, quoique développée spécifiquement pour les besoins de GnuPG, la carte OpenPGP est compatible avec le [standard PKCS\#15](https://web.archive.org/web/20131001024106/http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-15-cryptographic-token-information-format.htm), qui définit une manière commune de stocker et d’accéder à des données cryptographiques sur une carte à puce. En fait, on peut voir la carte OpenPGP comme une carte PKCS\#15, avec quelques spécificités propres à OpenPGP en plus. (Réciproquement, GnuPG peut aussi exploiter des cartes PKCS\#15 standards en plus de « sa » carte OpenPGP.)
 
 
 
@@ -1277,7 +1277,7 @@ Côté client, donc, vous devez avoir fait signer votre requête de certificat p
 
 > **Note**
 >
-> En principe, Scute devrait aussi être utilisable par n’importe quelle application capable d’utiliser un module [PKCS \#11](http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-11-cryptographic-token-interface-standard.htm) (Chromium par exemple). Mais je n’ai testé que Firefox, LibreOffice et Thunderbird (voir plus bas).
+> En principe, Scute devrait aussi être utilisable par n’importe quelle application capable d’utiliser un module [PKCS \#11](https://web.archive.org/web/20140914121416/http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-11-cryptographic-token-interface-standard.htm) (Chromium par exemple). Mais je n’ai testé que Firefox, LibreOffice et Thunderbird (voir plus bas).
 
 
 
@@ -1363,7 +1363,7 @@ Dans tous les cas d’utilisation du certificat X.509 présentés ci-dessus, la 
 
 
 
-Il est toutefois possible de stocker le certificat sur la carte OpenPGP elle-même, ce qui le rend utilisable indépendamment de GpgSM. En fait, cela transforme *de facto* la carte en un *token* [PKCS \#15](http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-15-cryptographic-token-information-format.htm), utilisable avec n’importe quel système ou application compatible avec ce format.
+Il est toutefois possible de stocker le certificat sur la carte OpenPGP elle-même, ce qui le rend utilisable indépendamment de GpgSM. En fait, cela transforme *de facto* la carte en un *token* [PKCS \#15](https://web.archive.org/web/20131001024106/http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/pkcs-15-cryptographic-token-information-format.htm), utilisable avec n’importe quel système ou application compatible avec ce format.
 
 
 

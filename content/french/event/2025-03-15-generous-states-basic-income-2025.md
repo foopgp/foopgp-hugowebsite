@@ -42,7 +42,7 @@ C'est dans ce cadre, que [Jean-Jacques](/fr/author/jean-jacques-brucker/), en ta
 
 Tout le programme :
 
-  [https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf](https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf)
+  [https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf](https://web.archive.org/web/20250325094819/https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf)
 
 Plus d'informations :
 

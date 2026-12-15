@@ -32,7 +32,7 @@ speaker:
 
 The full program is available at:
 
-  [https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf](https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf)
+  [https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf](https://web.archive.org/web/20250325094819/https://www.revenudebase.info/wp-content/uploads/2025/03/Programme-previsionnel-.pdf)
 
 More information has been published at the conference site:
 

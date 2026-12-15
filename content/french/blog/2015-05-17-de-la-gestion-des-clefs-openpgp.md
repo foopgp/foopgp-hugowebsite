@@ -149,11 +149,11 @@ Le « support de votre choix » peut être une clef USB, une carte SD, une [
 
 Où conserver le support ? Là où on ne vous le volera pas, mais aussi et surtout là où vous ne le _perdrez_ pas (égarer le support est un risque probablement plus grand que le risque de vol, à mon avis). Donc, _pas_ caché quelque part dans un coin improbable (sous l’oreiller, dans une brique creuse de la cheminée ou sous une latte de parquet), mais plutôt proprement rangé dans un tiroir, en fait au même endroit que là où vous rangez déjà vos papiers et autres trucs importants.
 
-(La FSF Europe recommande [une grotte gardée par des orques](http://wiki.fsfe.org/Card_howtos/Card_with_subkeys_using_backups#Keep_that_medium_in_a_save_place), ce qui est certainement efficace, mais si vous n’avez pas ni grottes ni orques dans votre région, un coffre-fort gardé par des banquiers peut aussi faire l’affaire.)
+(La FSF Europe recommande [une grotte gardée par des orques](https://web.archive.org/web/20150502080633/http://wiki.fsfe.org/Card_howtos/Card_with_subkeys_using_backups#Keep_that_medium_in_a_save_place), ce qui est certainement efficace, mais si vous n’avez pas ni grottes ni orques dans votre région, un coffre-fort gardé par des banquiers peut aussi faire l’affaire.)
 
 Une option intéressante est d’utiliser une méthode de [secret réparti](http://fr.wikipedia.org/wiki/Secret_r%C3%A9parti) pour partager la clef privée en _n_ fragments, dont _m_ sont nécessaires pour reconstituer la clef complète. La clef peut ainsi répartie sur plusieurs supports sans que la perte de l’un d’entre eux ne fasse perdre toute la clef, et sans que le vol de l’un d’entre eux ne compromette toute la clef non plus.
 
-Chez moi, j’utilise [libgfshare](http://www.digital-scurf.org/software/libgfshare), une implémentation de la méthode de secret réparti d’Adi Shamir, pour mettre en œuvre cette dernière option.
+Chez moi, j’utilise [libgfshare](https://web.archive.org/web/20150607142945/http://www.digital-scurf.org/software/libgfshare), une implémentation de la méthode de secret réparti d’Adi Shamir, pour mettre en œuvre cette dernière option.
 
 ## Stockage hors-ligne des sous-clefs
 

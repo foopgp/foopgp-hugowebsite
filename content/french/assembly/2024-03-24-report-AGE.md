@@ -57,7 +57,7 @@ Secrétaire de séance : Alain BAYLE
 Une assemblée tenue le 29 mai 2023 avait passé en revue les Statuts et discuté des potentielles évolutions.
 Les Statuts ont été initialement adoptés en assemblée générale constitutive du 20 mars 2023 (in memoriam Marcelle-Christianne FONTANA-BRUCKER)*
 
-*Les Statuts ont fait l’objet d’une première et unique publication au [Journal officiel des associations et fondations d'entreprise (JOAFE), annonce n° 88, parution n° 20230015 en date du 11 avril 2023](https://www.journal-officiel.gouv.fr/pages/associations-detail-annonce-carte/?q.id=id:202300150088).
+*Les Statuts ont fait l’objet d’une première et unique publication au [Journal officiel des associations et fondations d'entreprise (JOAFE), annonce n° 88, parution n° 20230015 en date du 11 avril 2023](https://web.archive.org/web/20250125201312/https://www.journal-officiel.gouv.fr/pages/associations-detail-annonce-carte/?q.id=id:202300150088).
 Il sera procédé à la transmission au Greffe des associations et à la publication au JOAFE des Statuts modifiés à la suite de la présente assemblée générale extraordinaire.*
 
 

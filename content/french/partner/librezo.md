@@ -19,6 +19,6 @@ type: "partner"
 ---
 
 Entreprise spécialisé dans des solutions d'auto-hébergement, notamment de
-services [NextCloud](https://nextcloud.com/fr_FR/) ou [Odoo](https://www.odoo.com/fr_FR/)
+services [NextCloud](https://nextcloud.com/fr/) ou [Odoo](https://www.odoo.com/fr_FR/)
 configurés dans des systèmes [Debian GNU/Linux](https://www.debian.org/index.fr.html).
 

@@ -53,7 +53,7 @@ Jean-Jacques BRUCKER présente oralement le rapport des principales activités 2
 
 Croissance continue du nombre des membres actifs (24 actuellement).
 
-Prospection continue pour identifier convergences et partenaires susceptibles de contribuer à l’objet social de l’association : solutions technologiques basées sur les normes OpenPGP, développement collaboratif de projets logiciels liés à OpenPGP comme la monnaie libre [Ğ1/June](https://monnaie-libre.fr/la-g1-june/).
+Prospection continue pour identifier convergences et partenaires susceptibles de contribuer à l’objet social de l’association : solutions technologiques basées sur les normes OpenPGP, développement collaboratif de projets logiciels liés à OpenPGP comme la monnaie libre [Ğ1/June](https://web.archive.org/web/20240413153041/https://monnaie-libre.fr/la-g1-june/).
 
 Aménagement des locaux du siège social de l’association, notamment salle de réunion et postes informatiques.
 

@@ -24,7 +24,7 @@ type: "post"
 ***After more than three years of research and development [^CVjjb], we are immensely proud to deliver the first stable version of [djibian](/blog/2025-09-12-welcome-djibian/), the operating system that secures your data and respects your privacy***.
 
 
-[^CVjjb]: The R&D could even be estimated at more than 15 years, if we are to believe the [founder's impressive resume](https://domesticserver.org/myresume/) (in all modesty, of course, since no one reads the footnotes anyway... right?).
+[^CVjjb]: The R&D could even be estimated at more than 15 years, if we are to believe the [founder's impressive resume](https://openudc.org/myresume/) (in all modesty, of course, since no one reads the footnotes anyway... right?).
 
 ---
 

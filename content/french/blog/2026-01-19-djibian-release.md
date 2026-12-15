@@ -20,7 +20,7 @@ type: "post"
 
 ***Après plus de 3 ans de Recherche et Développement [^CVjjb], nous avons l'immense fierté de livrer la première version stable de [Djibian](/fr/blog/2025-09-12-welcome-djibian/), le système d'exploitation qui sécurise vos données et respecte votre vie privée***.
 
-[^CVjjb]: On pourrait même chiffrer la R&D à plus de 15 ans, si l'on en croit le [CV impressionnant du fondateur](https://domesticserver.org/myresume/) (en toute modestie bien sûr, de toute façon personne ne lit les notes de bas de page... n'est-ce pas ?).
+[^CVjjb]: On pourrait même chiffrer la R&D à plus de 15 ans, si l'on en croit le [CV impressionnant du fondateur](https://openudc.org/myresume/) (en toute modestie bien sûr, de toute façon personne ne lit les notes de bas de page... n'est-ce pas ?).
 ---
 
 Cette première version pose et fournit le premier étage de [la fusée](/fr/solutions/activity-rd/) : **PGP ID**.

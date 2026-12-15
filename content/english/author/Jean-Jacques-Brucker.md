@@ -15,7 +15,7 @@ social:
   - icon : "ti-codeberg"
     link : "https://codeberg.org/jbar"
   - icon : "ti-world"
-    link : "https://domesticserver.org/myresume/"
+    link : "https://openudc.org/myresume/"
   - icon : "ti-gnupg"
     link : "https://keys.foopgp.org/pks/lookup?op=index&search=0x5A4C3C2BEB86516D53BAD6BFFE1349E747CF1896"
 ---

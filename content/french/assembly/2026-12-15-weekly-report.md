@@ -40,9 +40,9 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 
 | | Entités | € | Ɉ |
 |---|---:|---:|---:|
-| Certifiés (u4) | 22 | 50 777,07 € | 165,584838 Ɉ à créer |
-| Non certifiés | 44 adresses courriel | 16 737,74 € | — |
-| **Total** | 22 certifiés + 44 adresses | **67 514,81 €** | |
+| Certifiés (u4) | 22 identités (24 adresses) | 50 777,07 € | 165,584838 Ɉ à créer |
+| Non certifiés | 44 adresses | 16 737,74 € | — |
+| **Total** | **68 adresses courriel** | **67 514,81 €** | **165,584838 Ɉ** à créer |
 
 *Le journal des cotisations va jusqu’au 30 novembre 2026 : les paiements de décembre n’ont pas encore été relevés.*
 
@@ -66,7 +66,7 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 
 ### Production des deux semaines (1er — 15 décembre)
 
-- **L’identifiant d’entité (eid) se lit désormais dans une seule identité, dédiée** (`UID:urn:eid:…`), et plus au milieu du nom : foodjis, pgpid et les bash-libs ont changé ensemble, et le brouillon de spécification [draft-foopgp-openpgp-vcard-01](https://foopgp.org/documents/en/draft-foopgp-openpgp-vcard-01.txt) l’écrit. Un certificat à l’ancien format se met à jour **en un geste** depuis foodjis (voir ci-dessous).
+- **L’identifiant d’entité (eid) se lit désormais dans une identité dédiée du certificat**, et plus au milieu du nom : foodjis, pgpid et les bash-libs ont changé ensemble, et le brouillon de spécification [draft-foopgp-openpgp-vcard-01](https://foopgp.org/documents/en/draft-foopgp-openpgp-vcard-01.txt) l’écrit. Un certificat à l’ancien format se met à jour **en un geste** depuis foodjis (voir ci-dessous).
 - **foodjis sort en version 1.9.4**, sur le Google store et sur <https://foodjis.foopgp.org/> :
   - la page « Dernière clé connectée » juge à part l’identité et la clé de sécurité, chacune avec son action : **« Passer au format PGP ID »** inscrit l’identifiant d’entité (repris de l’ancienne identité, de la clé, ou établi par les pages de l’étape I) ; **« Configurer pour PGP ID »** écrit sur la clé ce qui lui manque ;
   - les clés de sécurité **RSA et NIST** signent, déchiffrent et ouvrent des sessions SSH ; jusqu’ici, seules les clés Ed25519 y parvenaient ;

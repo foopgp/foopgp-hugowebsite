@@ -9,7 +9,7 @@ image: "images/banner/foopgp+dji+djibian.png"
 type: "meeting"
 ---
 
-***Présents : [À COMPLÉTER — JJB].***
+***Présents : Eric L., Aveline G., Jean-Jacques B., Laurent C.***
 
 ### Ordre du jour prochaine visio mardi [À COMPLÉTER — JJB : 22 décembre, ou pause des fêtes ?] à 21h sur NextCloud : <https://cloud.foopgp.org/call/yfomgu8q>
 
@@ -58,11 +58,34 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
 
 ### Revue de presse
 
-- [À COMPLÉTER — JJB]
+- L’IA mathématicienne fragilise aussi la cryptographie classique <https://www.silicon.fr/cybersecurite-1371/ia-cryptographie-ecc-256-230897> (cela nous impacte, voir “au coeur de la réunion”)
+- L’IA de Google peut considérer à tort qu’un compte a été créé par un robot et prendre l’initiative de le supprimer : <https://www.lesnumeriques.com/appli-logiciel/c-est-l-alerte-maximale-des-comptes-google-sont-bloques-par-erreur-du-jour-au-lendemain-meme-elon-musk-s-en-alarme-n269093.html>
+- À cause de l’IA, les centres antipoisons sont saturés : <https://www.journaldugeek.com/2026/12/03/a-cause-de-lia-les-centres-antipoison-sont-satures>
+- De temps en temps l’IA peut avoir des avantages :
+  - pour faire des économies  : <https://www.lesnumeriques.com/intelligence-artificielle/il-confie-ses-factures-et-ses-achats-a-l-ia-de-meta-elle-lui-fait-economiser-plus-de-2-700-en-deux-semaines-en-negociant-a-sa-place-381-n268538.html>
+  - pour aider les élèves à faire leurs devoirs (mais pas les faire à leur place) : <https://www.sudouest.fr/gironde/libourne/gironde-a-12-ans-deux-collegiens-creent-collegi-hein-une-ia-pour-faire-ses-devoirs-sans-tricher-31658690.php>
+- Les piratages continuent :
+  - Le Pentagone vient de tomber : <https://www.lesnumeriques.com/intelligence-artificielle/une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber-n269513.html>
+  - Trois Ministères touchés en une semaine dont Bercy par une cyberattaque à cause d’une faille dans un produit Microsoft : <https://www.frandroid.com/marques/3365491_bercy-pirate-via-une-faille-microsoft-trois-ministeres-touches-en-une-semaine>
+  - Des pirates peuvent lire vos courriels pro à cause d’une faille critique que Microsoft ne peut pas corriger : <https://www.lesnumeriques.com/societe-numerique/alerte-outlook-des-pirates-peuvent-lire-vos-emails-pro-la-faille-est-critique-et-microsoft-n-a-aucun-correctif-n269341.html>
+  - Le CHU de Bordeaux c’est fait voler 30 Go de données : <https://www.journaldugeek.com/2026/12/01/le-chu-de-bordeaux-sest-fait-voler-30-go-de-donnees-des-millions-de-dossiers-medicaux-sont-dans-la-nature>
+- *“C’est dans les vieux pots qu’on fait les meilleures soupes”* ou *“le retour des technologies que l’on pensait obsolètes et abandonnées”* :
+  - Les micro-films : <https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html>
+  - et les K7 vidéos : <https://www.journaldugeek.com/2026/11/30/pourquoi-les-k7-reviennent-en-force-grace-a-lia-une-revolution-inattendue>
 
 ### Au cœur de la réunion
 
-- [À COMPLÉTER — JJB : retour sur OSXP Paris]
+- Perturbation cryptographique du moment : des mathématiciens ayant réussi à affaiblir les courbes elliptiques : le coût en énergie pour casser une X25519 descendrait à quelques dizaines de millions de dollars. Donc tout le monde met à jour ses algorithmes par défaut, et nous aussi  : les certificats générés par les prochaines versions de foodjis seront en NIST P-384, ce qui implique de nouveaux QR code (version 7).
+- OSXP Paris
+  - Demo et prises de contact avec 
+    - Murena
+    - Linagora (très intéressés)
+    - Nitrokeys (très intéressés) 
+    - Worteks
+    - Electrocycle <https://www.electrocycle.co/>
+    - Axiom Team
+  - Initiative [https://super-stack.eu](https://super-stack.eu/) à rejoindre
+- L’ELURC pense à nous (Merci Aveline) : <https://wallet.bretaigne.bzh/dji>
 
 ### Production des deux semaines (1er — 15 décembre)
 
@@ -86,9 +109,8 @@ Confer [règlement intérieur](https://foopgp.org/fr/about/rules-of-procedures/)
   - on y cherche un certificat par adresse courriel, par **nom exact**, ou par une partie de l’**identifiant d’entité** ;
   - jusqu’à **100 certificats en une seule demande**, ce qui accélère le rafraîchissement d’un trousseau ;
   - il sert lui-même ses pages : la recherche, la carte de visite tirée d’un certificat, les générateurs d’identifiant d’entité, et une **FAQ** qui explique PGP ID ;
-  - [À COMPLÉTER — JJB : date de la bascule de keys.foopgp.org vers foocks]
+  - keys.foopgp.org devrait basculer prochainement vers foocks
 - **foopgp.org** : près d’une centaine de **liens morts réparés** — liens internes, ancres, et liens vers des sites disparus remplacés par leur nouvelle adresse ou par une copie d’archive datée.
-- [À COMPLÉTER — JJB : keys.foopgp.org (onak 0.6.5.foopgp19, 3 décembre) signale désormais aux administrateurs une adresse courriel revendiquée par deux identités différentes — déployé ? à mentionner ?]
 
 ### TODO — Tâches à faire
 
@@ -97,7 +119,7 @@ Liste non-exhaustive des tâches à réaliser ou chantiers en cours :
 - **beedjis** & **Comptabilité Ɉ** — tâche prioritaire en cours. (Drafts des Innovations et concepts sous-jacents : [ici](https://foopgp.org/documents/en/).)
 - **Comptabilité €** ([dépôt](https://codeberg.org/foopgp/foopgp-cashflow) git non-public) — automatiser la chaîne HelloAsso : les paiements se reprennent désormais par l’API de HelloAsso (de septembre à novembre), sans écraser les corrections faites à la main ; reste à la faire tourner seule, au plus près du temps réel, et à remercier automatiquement.
 - **Outil en ligne de commande pgpid** — Une complète revue de code est necessaie avant toute présentation à une communauté extérieure (Debian, LibrePGP).
-- **Serveur de certificats** (<https://keys.foopgp.org/>) — remplacer [onak-foopgp](https://codeberg.org/foopgp/onak) par [foocks](https://github.com/foopgp/foocks), désormais proche ; puis durcissement et redondance.
+- **Serveur de certificats** (<https://keys.foopgp.org/>) — remplacer [onak-foopgp](https://codeberg.org/foopgp/onak) par [foocks](https://github.com/foopgp/foocks).
 - **Adresses de courriel** — publier les clés de `*@foopgp.org` par le mécanisme standard de découverte (WKD).
 - **Messagerie foomms** — L’édition **foomms+**, qui glisse l’historique des appels entre les messages (le magasin Google ne l’autorise pas à une messagerie), a été refusée par F-Droid faute de trois mois d’existence ; la demande est rouverte, en faisant valoir que l’application a déjà des utilisateurs et est déjà sur le Play Store.
 - **foodjis pour PC** — Le refaire plus sobre, avec les leçons de foodjis-android : moins de dépendances, une construction plus légère et plus rapide.

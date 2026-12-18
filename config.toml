@@ -278,6 +278,13 @@ link = "/contact"
 
 [[params.social]]
 title = "contribute"
+icon = "ti-github" # themify icon : https://themify.me/themify-icons
+link = "https://github.com/foopgp"
+target="_blank"
+
+# Codeberg kept beside GitHub until the move of our repositories to GitHub is over.
+[[params.social]]
+title = "contribute"
 icon = "ti-codeberg" # themify icon : https://themify.me/themify-icons
 link = "https://codeberg.org/foopgp"
 target="_blank"
